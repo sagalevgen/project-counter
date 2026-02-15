@@ -1,0 +1,119 @@
+:root {
+    --bg-color: #f0f2f5;
+    --text-color: #1a1a1a;
+    --accent: #646cff;
+    --card-bg: #ffffff;
+    --input-bg: #ffffff;
+}
+
+body.dark {
+    --bg-color: #1a1a1a;
+    --text-color: #f0f2f5;
+    --accent: #747bff;
+    --card-bg: #2d2d2d;
+    --input-bg: #3d3d3d;
+}
+
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: all 0.3s ease;
+}
+
+.counter-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 50px;
+    border-radius: 30px;
+    background-color: var(--card-bg);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+    transition:
+        background-color 0.3s,
+        transform 0.2s;
+}
+
+.display {
+    font-size: 10rem;
+    font-weight: 900;
+    line-height: 1;
+    color: var(--accent);
+    margin: 10px 0;
+
+    text-shadow: 0 0 20px rgba(100, 108, 255, 0.2);
+}
+
+.step-control {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.step-control input {
+    width: 70px;
+    padding: 8px;
+    border: 2px solid var(--accent);
+    border-radius: 10px;
+    background: var(--input-bg);
+    color: var(--text-color);
+    font-size: 1.1rem;
+    text-align: center;
+    outline: none;
+    transition: 0.2s;
+}
+
+.step-control input:focus {
+    box-shadow: 0 0 10px var(--accent);
+}
+
+.controls {
+    display: flex;
+    gap: 15px;
+}
+
+button {
+    min-width: 80px;
+    padding: 14px 28px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 15px;
+    border: 2px solid var(--accent);
+    background: transparent;
+    color: var(--text-color);
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    background: var(--accent);
+    color: white;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+.theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 100;
+    border-radius: 50px;
+    background: var(--card-bg);
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
